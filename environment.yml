@@ -1,0 +1,18 @@
+name: ok3d
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy>=1.24
+  - scipy>=1.11
+  - scikit-image>=0.21
+  - matplotlib>=3.7
+  - jupyterlab>=4.0
+  - notebook>=7.0
+  - ipykernel
+  - ipywidgets
+  - tqdm
+  - pip
+  - pip:
+      - nbconvert
